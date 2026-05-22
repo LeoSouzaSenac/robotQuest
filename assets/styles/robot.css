@@ -1,0 +1,134 @@
+.robot-card{
+  max-width:1200px;
+}
+
+.robot-top{
+  display:flex;
+  gap:30px;
+  flex-wrap:wrap;
+}
+
+.robot-world{
+  flex:1;
+  min-width:320px;
+}
+
+.robot-grid{
+  width:100%;
+  aspect-ratio:1;
+
+  background:
+  linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px);
+
+  background-size:60px 60px;
+
+  background-color:#121212;
+
+  border-radius:24px;
+
+  border:1px solid var(--border);
+
+  position:relative;
+
+  overflow:hidden;
+}
+
+.robot{
+  position:absolute;
+
+  width:60px;
+  height:60px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:2rem;
+
+  left:0;
+  top:0;
+
+  transition:.4s cubic-bezier(.2,.8,.2,1);
+}
+
+.goal{
+  position:absolute;
+
+  right:0;
+  bottom:0;
+
+  width:60px;
+  height:60px;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  font-size:2rem;
+}
+
+.robot-editor{
+  width:420px;
+
+  background:var(--surface);
+
+  border:1px solid var(--border);
+
+  border-radius:24px;
+
+  overflow:hidden;
+}
+
+.terminal-header{
+  padding:14px 18px;
+
+  border-bottom:1px solid var(--border);
+
+  font-family:"Syne", sans-serif;
+  font-weight:700;
+}
+
+#robotCode{
+  width:100%;
+  height:300px;
+
+  background:#0d0d0d;
+
+  color:#6df7c1;
+
+  border:none;
+  outline:none;
+
+  resize:none;
+
+  padding:20px;
+
+  font-size:15px;
+  line-height:1.7;
+
+  font-family:monospace;
+}
+
+.robot-buttons{
+  padding:16px;
+
+  display:flex;
+  gap:12px;
+}
+
+.robot-console{
+  margin-top:20px;
+
+  background:#0d0d0d;
+
+  border-radius:18px;
+
+  padding:18px;
+
+  color:#6df7c1;
+
+  font-family:monospace;
+
+  min-height:80px;
+}
